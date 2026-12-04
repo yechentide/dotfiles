@@ -8,7 +8,11 @@ alias PlistBuddy='/usr/libexec/PlistBuddy'
 alias symbolicatecrash='/Applications/Xcode.app/Contents/SharedFrameworks/DVTFoundation.framework/Versions/A/Resources/symbolicatecrash'
 alias rscp='rsync -zh --progress'
 
-alias ls='ls --color=auto'
+if [[ $(uname) == 'Darwin' ]]; then
+    alias ls='/bin/ls -G'
+else
+    alias ls='ls --color=auto'
+fi
 alias ll='ls -l'
 alias la='ls -a'
 alias lla='ls -la'
