@@ -15,12 +15,18 @@ set -u
 
 logger -p info 'コマンドラインツールをインストールします...'
 count_down 3
-brew install --formula cloc jq tealdeer tmux tree
-brew install --formula fnm go shellcheck swiftlint
+brew install --formula cloc jq tealdeer tree ripgrep
+brew install --formula fnm go shellcheck swiftlint swiftformat
+brew install --formula tailscale
 
 logger -p info 'GUIをインストールします...'
 count_down 3
-brew install --cask hex-fiend iterm2 itsycal keka maccy loop shottr stats visual-studio-code sf-symbols google-chrome orbstack
+brew install --cask affinity sf-symbols
+brew install --cask hex-fiend zed
+brew install --cask google-chrome orbstack
+brew install --cask itsycal keka maccy loop shottr
+brew install --cask rex-app font-meslo-lg-nerd-font
 
 logger -p info '次のGUIアプリはApp Storeからインストールしてください'
-color_print -n tip 'Xcode, Pixelmator, Logoist, Tunacan2, Developer, TestFlight, MotionScape, Mockview, Interactful'
+color_print -n tip 'Xcode, Developer, TestFlight'
+color_print -n tip 'Pixelmator, Logoist, Tunacan2'

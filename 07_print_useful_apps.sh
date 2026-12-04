@@ -20,11 +20,11 @@ function divider() {
 
 divider
 color_print -n tip '[CLI - インストール] '
-color_print -n info 'wget   gnu-sed   fastfetch   smartmontools'
-color_print -n info 'moreutils   dateutils   coreutils   gnutls'
-color_print -n info 'htop   ffmpeg   imagemagick   nmap   arp-scan'
-color_print -n info 'cmake   goose   sqlc   ollama'
-color_print -n info 'luajit   swiftdraw'
+color_print -n info 'シェル・基本ツール: wget   gnu-sed   coreutils   moreutils   dateutils   gnutls'
+color_print -n info '検索・システム管理: fastfetch   smartmontools   htop   tmux'
+color_print -n info 'メディア・ネットワーク: ffmpeg   imagemagick   nmap   arp-scan'
+color_print -n info '開発・ビルド: cmake   goose   sqlc   luajit   uv'
+color_print -n info 'AI・開発ツール: ollama   swiftdraw   asc'
 
 divider
 color_print -n tip '[CLI - 更新]'
@@ -32,18 +32,13 @@ color_print -n info 'zsh   git   rsync'
 
 divider
 color_print -n tip '[GUI - インストール]'
-color_print -n info 'steam   iina   obsidian   rectangle   hiddenbar'
-color_print -n info 'coteditor   sublime-text   boop   snipaste   termius   rapidapi   hoppscotch   bruno'
-color_print -n info 'magicavoxel   inkscape   blender   godot   mindmaster   figma   iconizer   obs'
-color_print -n info 'keycastr   kap   balenaetcher   mediahuman-audio-converter'
-color_print -n info 'wireshark   charles   teamviewer   vnc-viewer'
-color_print -n info '下载器:   folx   qbittorrent   downie'
-color_print -n info 'NTFS软件:   ntfstool   paragon-ntfs   tuxera-ntfs'
-color_print -n info 'chatgpt   miro   tableplus   temurin   pgadmin4   intellij-idea-ce'
-color_print -n info 'betterdisplay   macs-fan-control   responsively   karabiner-elements   mos'
+color_print -n info '開発・ターミナル: iterm2   visual-studio-code   coteditor   sublime-text'
+color_print -n info 'API・DB・開発: rapidapi   hoppscotch   rockxy   tableplus   temurin'
+color_print -n info 'デザイン・3D: magicavoxel   blender   godot   figma'
+color_print -n info '画像・動画・録画: snipaste   obs   cap   balenaetcher   mediahuman-audio-converter'
+color_print -n info 'システム・操作: rectangle   mac-mouse-fix   stats   keycastr   betterdisplay   macs-fan-control   karabiner-elements   mos'
+color_print -n info 'コミュニケーション・情報: steam   iina   obsidian'
 
 divider
 color_print -n tip '[App Store - インストール]'
-color_print -n info 'GIPHY_CAPTURE   Linearity_Curve(Vectornator)'
-color_print -n info 'Xnip   白描截屏取字   PuLaoSs   Icon_Set_Creator'
-color_print -n info 'DaVinci_Resolve_Studio'
+color_print -n info '画面収録・動画: GIPHY_CAPTURE   DaVinci_Resolve_Studio   MotionScape'
