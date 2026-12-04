@@ -39,6 +39,9 @@ if which git > /dev/null 2>&1; then
     git config --global core.editor vim                         # デフォルトのエディターを変更
     git config --global core.quotepath false                    # 日本語ファイル名をエンコードしない
     git config --global fetch.prune true                        # 削除されたリモートブランチをローカルに自動的に適用する
+    git config --global filter.pi-settings.clean "jq 'del(.lastChangelogVersion, .deviceId, .defaultProvider, .defaultModel, .enabledModels)'"
+    git config --global filter.pi-settings.smudge cat
+    git config --global filter.pi-settings.required true
     echo .DS_Store >> "$XDG_CONFIG_HOME/git/ignore"
 
     logger ok 'gitの設定:'

@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "safari-mcp": {
+      "command": "/usr/bin/safaridriver",
+      "args": ["--mcp"]
+    },
+    "chrome-devtools": {
+      "command": "npx",
+      "args": [
+        "chrome-devtools-mcp@latest",
+        "--no-usageStatistics",
+        "--no-performanceCrux"
+      ]
+    }
+  }
+}
+
