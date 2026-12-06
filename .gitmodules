@@ -1,3 +1,9 @@
 [submodule "bin"]
 	path = bin
 	url = https://github.com/yechentide/shell-utils.git
+[submodule "config/pi/extensions/pi-polanox"]
+	path = config/pi/extensions/pi-polanox
+	url = https://github.com/yechentide/pi-polanox.git
+[submodule "config/pi/extensions/pi-voice-input"]
+	path = config/pi/extensions/pi-voice-input
+	url = https://github.com/yechentide/pi-voice-input.git
