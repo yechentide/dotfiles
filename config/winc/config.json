@@ -1,0 +1,44 @@
+{
+  "editor": {
+    "size": 15,
+    "lineHeight": 1.5,
+    "quitOnLastWindowClose": true,
+    "wordWrap": true,
+    "newFileOnDoubleClick": true
+  },
+  "tree": {
+    "confirmDragAndDrop": false
+  },
+  "markdown": {
+    "strictLineBreaks": true,
+    "frontVertical": true
+  },
+  "update": {
+    "autoCheck": false
+  },
+  "telemetry": {
+    "enabled": false
+  },
+  "git": {
+    "enabled": true
+  },
+  "network": {
+    "proxyGit": false,
+    "proxyAi": false
+  },
+  "keyboard": {
+    "keymap": "vscode"
+  },
+  "format": {
+    "commands": {
+      "rust": false
+    }
+  },
+  "plugins": {
+    "enabled": true
+  },
+  "theme": "auto",
+  "lightTheme": "mist",
+  "darkTheme": "winc-night",
+  "language": "en-US"
+}
